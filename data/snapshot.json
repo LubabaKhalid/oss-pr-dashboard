@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T07:42:07Z",
+  "fetchedAt": "2026-12-11T09:12:23Z",
   "prs": [
     {
       "closed": null,
@@ -352,12 +352,12 @@
       "url": "https://github.com/canonical/multipass/pull/5339"
     },
     {
-      "closed": null,
+      "closed": "2026-12-10T18:10:34Z",
       "created": "2026-10-07T15:35:06Z",
       "draft": false,
       "number": 6477,
       "repo": "canonical/snapcraft",
-      "state": "open",
+      "state": "merged",
       "title": "feat: add snapd-info project key",
       "url": "https://github.com/canonical/snapcraft/pull/6477"
     },
