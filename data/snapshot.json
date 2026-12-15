@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T09:12:23Z",
+  "fetchedAt": "2026-12-15T10:01:44Z",
   "prs": [
     {
       "closed": null,
@@ -522,12 +522,12 @@
       "url": "https://github.com/docling-project/docling/pull/4727"
     },
     {
-      "closed": null,
+      "closed": "2026-12-14T12:36:40Z",
       "created": "2026-10-08T18:28:20Z",
       "draft": false,
       "number": 4704,
       "repo": "docling-project/docling",
-      "state": "open",
+      "state": "merged",
       "title": "fix(layout): preserve outer section header for nested same-label clusters",
       "url": "https://github.com/docling-project/docling/pull/4704"
     },
@@ -722,22 +722,22 @@
       "url": "https://github.com/google/googletest/pull/5095"
     },
     {
-      "closed": null,
+      "closed": "2026-12-14T22:53:15Z",
       "created": "2026-10-23T09:23:14Z",
       "draft": false,
       "number": 8779,
       "repo": "google/guava",
-      "state": "open",
+      "state": "closed",
       "title": "Fix `LoadingCache` entry count after `invalidateAll()` races with a refresh",
       "url": "https://github.com/google/guava/pull/8779"
     },
     {
-      "closed": null,
+      "closed": "2026-12-14T22:51:04Z",
       "created": "2026-10-23T09:23:10Z",
       "draft": false,
       "number": 8778,
       "repo": "google/guava",
-      "state": "open",
+      "state": "closed",
       "title": "Don't leave a cache entry stuck loading forever when its `Weigher` throws",
       "url": "https://github.com/google/guava/pull/8778"
     },
