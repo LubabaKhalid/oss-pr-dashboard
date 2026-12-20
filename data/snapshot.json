@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T10:01:44Z",
+  "fetchedAt": "2026-12-20T21:31:44Z",
   "prs": [
     {
       "closed": null,
@@ -1052,12 +1052,12 @@
       "url": "https://github.com/open-metadata/OpenMetadata/pull/35752"
     },
     {
-      "closed": null,
+      "closed": "2026-12-20T19:16:16Z",
       "created": "2026-10-13T15:53:03Z",
       "draft": false,
       "number": 35371,
       "repo": "open-metadata/OpenMetadata",
-      "state": "open",
+      "state": "merged",
       "title": "Fixes 35036: Trigger tagCategory alerts on Classification changes",
       "url": "https://github.com/open-metadata/OpenMetadata/pull/35371"
     },
