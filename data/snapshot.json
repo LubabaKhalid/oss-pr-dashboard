@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T21:31:44Z",
+  "fetchedAt": "2026-12-29T01:49:18Z",
   "prs": [
     {
       "closed": null,
@@ -62,12 +62,12 @@
       "url": "https://github.com/IBM/mcp-context-forge/pull/7123"
     },
     {
-      "closed": null,
+      "closed": "2026-12-29T00:54:57Z",
       "created": "2026-10-13T21:36:10Z",
       "draft": false,
       "number": 14113,
       "repo": "QwenLM/qwen-code",
-      "state": "open",
+      "state": "closed",
       "title": "fix(core): fall back on a 429 that carries an unrecognized provider code",
       "url": "https://github.com/QwenLM/qwen-code/pull/14113"
     },
